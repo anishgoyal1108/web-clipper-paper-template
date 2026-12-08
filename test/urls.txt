@@ -1,0 +1,15 @@
+arxiv https://arxiv.org/abs/1706.03762
+nature https://www.nature.com/articles/nphoton.2017.93
+nature2 https://www.nature.com/articles/s41586-021-03819-2
+aps https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.91.015006
+quantum https://quantum-journal.org/papers/q-2018-08-06-79/
+pmlr https://proceedings.mlr.press/v139/radford21a.html
+acl https://aclanthology.org/N19-1423/
+jmlr https://www.jmlr.org/papers/v15/srivastava14a.html
+neurips https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+cvf https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html
+atypon https://www.science.org/doi/10.1126/science.aan8083
+ieee https://ieeexplore.ieee.org/document/726791
+pubmed https://pubmed.ncbi.nlm.nih.gov/34265844/
+hf https://huggingface.co/papers/1706.03762
+biorxiv https://www.biorxiv.org/content/10.1101/2021.10.04.463034v2.full

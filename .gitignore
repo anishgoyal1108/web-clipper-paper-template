@@ -1,0 +1,8 @@
+test/obsidian-clipper/
+test/out/
+test/fixtures/*
+!test/fixtures/atypon.html
+!test/fixtures/ieee.html
+!test/fixtures/pubmed.html
+!test/fixtures/hf.html
+!test/fixtures/biorxiv.html
